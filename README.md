@@ -1,22 +1,5 @@
 # software-review
 
-Repositorio para aprender sobre el proceso de [revisión de software por pares de rOpenSci](https://ropensci.org/es/software-review/).
-
-[Contenido](https://ropensci-training.github.io/software-review/)
-
-## Contribuciones
-
-El workflow esta explicado en CLAUDE.md (podes renombrarlo, e.g. `mv CLAUDE.md GEMINI.md`):
-
-- Hace cambios en cualquier `index*.qmd` o README.md
-- indiciar `claude` y escribi
-  - "sync" para aplicar los mismos cambios en todas las lenguas disponibles
-  - "preview" para visualizar el website
-- Publica via un commit a `main` (ej. via un PR)
-
----
-
-Licencia: [Atribución/Reconocimiento-NoComercial 4.0 Internacional](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
 
 <details><summary>EN</summary>
 
@@ -39,3 +22,22 @@ The workflow is explained in CLAUDE.md (you may rename it, e.g. `mv CLAUDE.md GE
 License: [Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)
 
 </details>
+
+
+Repositorio para aprender sobre el proceso de [revisión de software por pares de rOpenSci](https://ropensci.org/es/software-review/).
+
+[Contenido](https://ropensci-training.github.io/software-review/)
+
+## Contribuciones
+
+El workflow esta explicado en CLAUDE.md (podes renombrarlo, e.g. `mv CLAUDE.md GEMINI.md`):
+
+- Hace cambios en cualquier `index*.qmd` o README.md
+- indiciar `claude` y escribi
+  - "sync" para aplicar los mismos cambios en todas las lenguas disponibles
+  - "preview" para visualizar el website
+- Publica via un commit a `main` (ej. via un PR)
+
+---
+
+Licencia: [Atribución/Reconocimiento-NoComercial 4.0 Internacional](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
